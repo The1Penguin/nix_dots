@@ -125,3 +125,7 @@
 
 (setq eldoc-echo-area-prefer-doc-buffer t)
 (add-hook 'nael-mode-hook (lambda () (local-set-key (kbd "C-c TAB") 'eldoc-doc-buffer)))
+
+(after! tuareg
+  (remove-hook 'tuareg-mode-local-vars-hook #'opam-switch-mode))
+(setq tuareg-opam-insinuate nil)

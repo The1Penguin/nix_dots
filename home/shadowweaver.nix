@@ -44,6 +44,7 @@ in
     software/qview.nix
     software/rdp.nix
     software/river.nix
+    software/sbx.nix
     software/spotify.nix
     software/swayidle.nix
     (import software/syncthing.nix (args // { homeDir = homeDir; }))

@@ -39,6 +39,7 @@ args@{ config, lib, pkgs, ... }:
       ../software/printer.nix
       ../software/river.nix
       ../software/solaar.nix
+      ../software/ssh.nix
       ../software/swaylock.nix
       ../software/tailscale.nix
       ../software/tkey.nix
