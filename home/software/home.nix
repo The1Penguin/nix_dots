@@ -17,6 +17,7 @@
     download = "${homeDir}/dwn";
     music = "${homeDir}/msc";
     pictures = "${homeDir}/pic";
+    projects = "${homeDir}/doc/projects";
     publicShare = "${homeDir}/srv";
     templates = "${homeDir}/doc/templates";
     videos = "${homeDir}/vid";
